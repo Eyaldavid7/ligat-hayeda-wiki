@@ -1,0 +1,31 @@
+title: "ליגת הידע – Wiki"
+description: "A public wiki about ליגת הידע (Knowledge League), a football-themed learning game for primary-school children, and the team behind it."
+remote_theme: just-the-docs/just-the-docs@v0.10.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
+aux_links:
+  "Play the live game":
+    - "https://body-league.netlify.app"
+aux_links_new_tab: true
+
+mermaid:
+  version: "10.9.1"
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: "A public wiki about ליגת הידע. The people on the team pages are fictional AI characters; team photos are AI-generated illustrations."
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
