@@ -36,8 +36,8 @@ Every team member below is a **fictional AI character** with an invented name an
 .oc-drops span{display:flex;justify-content:center}
 .oc-drops span::before{content:"";width:2px;height:14px;background:var(--line)}
 .oc-unit{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fafbfc;margin-top:12px}
-.oc-unit h4{margin:0 0 10px;font-size:.85rem;color:var(--ink);text-align:center}
-.oc-unit h4 small{display:block;font-weight:400;color:var(--mute);font-size:.72rem;margin-top:2px}
+.oc-unit h4{text-transform:none;letter-spacing:0;font-weight:700;margin:0 0 10px;font-size:.85rem;color:var(--ink);text-align:center}
+.oc-unit h4 small{text-transform:none;letter-spacing:0;display:block;font-weight:400;color:var(--mute);font-size:.72rem;margin-top:2px}
 .oc-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
 .oc-chip{text-align:left;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 10px}
 .oc-chip b{display:block;font-size:.84rem;color:var(--ink);line-height:1.2}
