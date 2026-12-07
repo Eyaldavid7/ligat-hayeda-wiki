@@ -9,7 +9,31 @@ permalink: /
 
 **ליגת הידע** is a football-themed learning game for primary-school children. It runs in the browser on a phone, a tablet or a computer. You can play it now at [body-league.netlify.app](https://body-league.netlify.app).
 
-![The home screen of the game on a phone](assets/screens/home.jpg){: width="300" }
+<style>
+.pn{display:flex;gap:22px;align-items:center;border-radius:18px;padding:22px 24px;margin:1.2rem 0 2rem;color:#fff;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 56px,rgba(0,0,0,0) 56px 112px),linear-gradient(160deg,#14834d,#0f6b3f 45%,#0b3d26)}
+.pn *{box-sizing:border-box}
+.pn-ph{flex:0 0 120px;border-radius:20px;padding:5px;background:#0c0f12;box-shadow:0 0 0 2px #2c3440,0 14px 28px rgba(0,0,0,.4);transform:rotate(-4deg)}
+.pn-ph img{display:block;width:100%;height:auto;border-radius:16px}
+.pn-t{min-width:0}
+.pn .pn-h{font-size:1.6rem;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin:0 0 8px;color:#fff}
+.pn .pn-h em{font-style:normal;color:#ffcf3a}
+.pn .pn-p{margin:0 0 14px;color:rgba(255,255,255,.86);font-size:.98rem}
+.pn-row{display:flex;flex-wrap:wrap;gap:10px}
+.pn a.pn-btn{display:inline-flex;align-items:center;font-weight:800;color:#1b1200;text-decoration:none;background:linear-gradient(180deg,#ffc94a,#f59e0b);padding:11px 20px;border-radius:999px;box-shadow:0 4px 0 #b86e00}
+.pn a.pn-btn:hover{color:#1b1200;transform:translateY(-1px)}
+.pn a.pn-gh{display:inline-flex;align-items:center;color:#fff;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;border:2px solid rgba(255,255,255,.45)}
+.pn a.pn-gh:hover{color:#fff;background:rgba(255,255,255,.1)}
+.pn a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:560px){.pn{flex-direction:column;text-align:center;padding:22px 16px}.pn-ph{flex:none;width:118px;margin:0 auto 4px}.pn-row{justify-content:center}.pn a.pn-btn,.pn a.pn-gh{width:100%;justify-content:center}}
+</style>
+<div class="pn">
+<div class="pn-ph"><img src="assets/screens/play-hattrick.jpg" alt="A maths match in the game: a right answer and a hat-trick celebration" width="600" height="1298"></div>
+<div class="pn-t">
+<p class="pn-h">Homework that plays like a <em>football season</em>.</p>
+<p class="pn-p">Right answer: goal. Wrong answer: VAR, a second look and a short explanation. Cups, a starting eleven and a sticker album keep him coming back.</p>
+<div class="pn-row"><a class="pn-btn" href="https://body-league.netlify.app" target="_blank" rel="noopener">▶ Play now — free</a><a class="pn-gh" href="playing/">See the game →</a></div>
+</div>
+</div>
 
 ## What the game is
 
