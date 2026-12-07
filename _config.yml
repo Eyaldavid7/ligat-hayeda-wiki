@@ -12,9 +12,7 @@ search_enabled: true
 heading_anchors: true
 color_scheme: light
 
-aux_links:
-  "Play the live game":
-    - "https://body-league.netlify.app"
+aux_links: {}
 aux_links_new_tab: true
 
 mermaid:

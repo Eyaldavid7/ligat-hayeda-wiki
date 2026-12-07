@@ -15,11 +15,11 @@ A high-level view, as of December 2026. Status words: *released* · *built, not 
 - **Cloud saves that merge safely** across devices, with save format version 2.
 - **Play recording and the analysis room** for the parent.
 - **Version B** of the football layer, as an A/B test on the same save.
-- **English reading & vocabulary** with adaptive levels, spaced repetition, a recorded voice, and a daily AI content refresh with rollback.
+- **English reading & vocabulary** with adaptive levels, spaced repetition, and a recorded voice. (A daily AI content refresh is built but **not running yet**: see Planned.)
 
-## In progress (built, not released)
+## Released, with follow-up fixes open
 
-Seven features wait for the full release gate (full green suite, independent QA, the go, then a phone check in A and B). A ticket review found six gaps to fix first, two of them about privacy in the family link.
+Seven features are live in the game. A ticket review and an external review found gaps that are being fixed in the next release, the most important about privacy in the family link.
 
 | Feature | Serves |
 |---|---|
@@ -37,6 +37,8 @@ Seven features wait for the full release gate (full green suite, independent QA,
 
 | Plan | What it is | Status |
 |---|---|---|
+| **Daily English refresh** | A scheduled AI agent writes a daily report and adds new passages and words, which the parent approves before the child sees them | Built, not running yet (waiting on a network setting) |
+| **Photos to a new season, on the phone** | The parent photographs book pages, worksheets or past exams in the app; the AI builds a season; the parent approves it step by step | Design in progress; building will start with the founder's family only |
 | **Multi-family accounts** | Sign-up for parents, up to a few child profiles per family (nicknames only), per-child saves, a family dashboard | Plan only; legal review first |
 | **WhatsApp photo-in, chapter-out** | A parent sends a photo of a school page; a draft chapter and a preview link come back for approval | Plan only; legal review first |
 | **Teacher mode** | A teacher creates a class; students join with parent approval; anonymised class progress; class-wide test dates | Plan only; legal review first |

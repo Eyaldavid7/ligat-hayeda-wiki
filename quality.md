@@ -66,7 +66,7 @@ Goal (in the child's or parent's words) · status truth · the flow with the exa
 
 Seven new features went out in **five deploys in one morning**, before a full green run, before independent QA, and before the go. Nothing was lost, but work was called "Done" that was not checked.
 
-**The rule that prevents it:** one release = one deploy, only after all three gates. The seven features were relabelled *built, not released*, and the live site went back to the last verified version.
+**The rule that prevents it:** one release = one deploy, only after all three gates. The live site went back to the last verified version; the seven features went live again later. From now on each deploy gets one line in a release log: date, version, test numbers, who did QA, who said go, and what was checked on a phone.
 
 ### The VAR giveaway
 

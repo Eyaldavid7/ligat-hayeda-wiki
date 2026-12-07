@@ -7,7 +7,7 @@ permalink: /
 
 # ליגת הידע (Knowledge League)
 
-**ליגת הידע** is a football-themed learning game for primary-school children. It runs in the browser on a phone, a tablet or a computer. You can play it now at [body-league.netlify.app](https://body-league.netlify.app).
+**ליגת הידע** is a football-themed learning game for primary-school children. It runs in the browser on a phone, a tablet or a computer. Today it is a private beta played by one family; it opens to other families after the privacy and legal checks.
 
 <style>
 .pn{display:flex;gap:22px;align-items:center;border-radius:18px;padding:22px 24px;margin:1.2rem 0 2rem;color:#fff;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 56px,rgba(0,0,0,0) 56px 112px),linear-gradient(160deg,#14834d,#0f6b3f 45%,#0b3d26)}
@@ -31,7 +31,7 @@ permalink: /
 <div class="pn-t">
 <p class="pn-h">Homework that plays like a <em>football season</em>.</p>
 <p class="pn-p">Right answer: goal. Wrong answer: VAR, a second look and a short explanation. Cups, a starting eleven and a sticker album keep him coming back.</p>
-<div class="pn-row"><a class="pn-btn" href="https://body-league.netlify.app" target="_blank" rel="noopener">▶ Play now — free</a><a class="pn-gh" href="playing/">See the game →</a></div>
+<div class="pn-row"><span class="pn-btn" style="cursor:default">Private family beta</span><a class="pn-gh" href="playing/">See the game →</a></div>
 </div>
 </div>
 

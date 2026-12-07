@@ -7,7 +7,7 @@ nav_order: 12
 
 ### Is the game free? Do I need an account?
 
-You can play it at [body-league.netlify.app](https://body-league.netlify.app) with no account and nothing to install. Progress is kept on your device; a player code adds cloud saving.
+Not yet open to the public. Today it is a private beta played by one family. It will open to other families only after a privacy notice, parent consent and a legal review are in place. It needs no install; progress is kept on the device, and a player code adds cloud saving.
 
 ### Who is it for?
 

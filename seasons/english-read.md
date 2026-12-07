@@ -6,7 +6,7 @@ nav_order: 4
 
 # קריאה ומילים באנגלית – English reading & vocabulary
 
-A season for English as a foreign language, for an Israeli grade-4 beginner (age 9-10). Unlike other seasons, its content is **not fixed**: it grows every day.
+A season for English as a foreign language, for an Israeli grade-4 beginner (age 9-10). Unlike other seasons, its content is **not fixed**: it is designed to grow every day (the daily refresh is not running yet).
 
 ![The English reading season: a reading match and a vocabulary match](../assets/screens/english-read-home.jpg){: width="280" }
 ![A reading question: the passage stays visible while answering](../assets/screens/english-read-match.jpg){: width="280" }

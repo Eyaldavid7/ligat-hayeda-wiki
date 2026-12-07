@@ -6,7 +6,7 @@ nav_order: 3
 
 # Helpers: VAR, return leg, test date, sports
 
-These seven features came from the advisory boards and the strategy offsite. They are **built but not yet released** to the live game: they wait for the full release gate (see [Quality & release](../quality.md)). The text below describes how they are designed to work.
+These seven features came from the advisory boards and the strategy offsite. They are **released** in the live game. A few follow-up fixes (mostly privacy in the family link) are being made in the next release (see [Quality & release](../quality.md)).
 
 {: .note }
 Status words used in this wiki: *plan only* → *built, not released* → *released* → *released and checked on a phone*.
@@ -34,7 +34,7 @@ Status words used in this wiki: *plan only* → *built, not released* → *relea
 
 - A small flag button on the answer card: "this question is weird".
 - The child (or parent) picks a reason: wrong answer, unclear, other.
-- Flags show up in the parent area. For the English reading season, the daily content refresh fixes or rewrites flagged questions.
+- Flags show up in the parent area. For the English reading season, the planned daily content refresh will fix or rewrite flagged questions.
 
 ## Then vs now (parent area)
 

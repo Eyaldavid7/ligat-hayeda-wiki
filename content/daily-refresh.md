@@ -6,7 +6,10 @@ nav_order: 2
 
 # Daily AI content refresh
 
-The English reading season gets new content every day from a **scheduled cloud AI agent** (Claude). It runs once a day with a fixed written prompt and no access to the code.
+{: .note }
+**Status: built, not running yet.** The scheduled agent is set up but cannot reach the game yet (a network setting is pending). New texts will need the parent's approval before the child sees them.
+
+The English reading season is designed to get new content every day from a **scheduled cloud AI agent** (Claude). It runs once a day with a fixed written prompt and no access to the code.
 
 ## What the agent does, in order
 

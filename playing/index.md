@@ -122,10 +122,10 @@ permalink: /playing/
 <p class="pp-title">Homework that plays like a <em>football season</em>.</p>
 <p class="pp-sub">This week's school material becomes a league. A right answer is a goal for you; a wrong one is a goal for the other team. Win cups, build your starting eleven, fill the sticker album, and get ready for the real test at school.</p>
 <div class="pp-ctas">
-<a class="pp-btn" href="https://body-league.netlify.app" target="_blank" rel="noopener">▶ Play now — free</a>
+<span class="pp-btn" style="cursor:default">Private family beta · opening to families later</span>
 <a class="pp-ghost" href="#how-it-works">How it works ↓</a>
 </div>
-<p class="pp-note">One web page. Nothing to install. Phone, tablet or computer.</p>
+<p class="pp-note">One web page. Nothing to install. Phone, tablet or computer. Today it is a private beta for one family; other families can join after the privacy and legal checks.</p>
 <div class="pp-phones" aria-hidden="false">
 <div class="pp-phone"><img src="../assets/screens/play-album.jpg" alt="The sticker album: player cards with ratings and flags" loading="lazy" width="600" height="1298"></div>
 <div class="pp-phone"><img src="../assets/screens/play-hattrick.jpg" alt="A maths match: a right answer and a big hat-trick celebration, 10:0 on the scoreboard" width="600" height="1298"></div>
@@ -167,10 +167,10 @@ permalink: /playing/
 <div class="pp">
 <p class="pp-lead">The football is the wrapper. Underneath, it is your child's real school material, with honest numbers for you.</p>
 <div class="pp-grid">
-<div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-english-read.jpg" alt="An English reading passage with a speaker button" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">English</span><b>English with a real, human-sounding voice</b><span>Short stories with questions. Tap 🔊 and a natural voice reads the passage aloud (made with a modern text-to-speech voice). New passages and words are added every day.</span></div></div>
+<div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-english-read.jpg" alt="An English reading passage with a speaker button" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">English</span><b>English with a natural-sounding recorded voice</b><span>Short stories with questions. Tap 🔊 and a natural voice reads the passage aloud (made with a modern text-to-speech voice). A daily refresh with new passages and words is planned.</span></div></div>
 <div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-english-vocab.jpg" alt="A vocabulary question: what does see mean" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">Levels</span><b>Levels that grow with him</b><span>Every topic has its own level. Harder questions open as he rises. English reading and vocabulary each go from 1 to 10.</span></div></div>
 <div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-countdown.jpg" alt="The test countdown banner on the home screen: 3 days left" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">Test on Thursday</span><b>A countdown to the real test</b><span>Set the date of the school test. The home screen counts down and tells him what to practise each day.</span></div></div>
-<div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-parents.jpg" alt="The parents' area: matches, accuracy and activity" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">Parents' area</span><b>Honest numbers, behind a lock</b><span><span class="pp-he">מעקב הורים</span>: matches, accuracy, weak topics and tips. For English reading, a short daily report too.</span></div></div>
+<div class="pp-card"><div class="pp-shot"><div class="pp-phone"><img src="../assets/screens/play-parents.jpg" alt="The parents' area: matches, accuracy and activity" loading="lazy" width="600" height="1298"></div></div><div class="pp-body"><span class="pp-pill">Parents' area</span><b>Honest numbers, behind a lock</b><span><span class="pp-he">מעקב הורים</span>: matches, accuracy, weak topics and tips. For English reading, a short daily report is planned.</span></div></div>
 <div class="pp-card pp-txt"><div class="pp-big">📸</div><div class="pp-body"><span class="pp-pill">Your school pages</span><b>Built from what the class learns</b><span>A parent photographs the class pages and a new season is made from them with an AI helper. You approve every step before your child sees a single question.</span></div></div>
 <div class="pp-card pp-txt"><div class="pp-big">🧠</div><div class="pp-body"><span class="pp-pill">Real learning</span><b>Mistakes become practice</b><span>Every miss shows why. Questions he gets wrong come back later in training, and lost topics return as a return leg a few days on.</span></div></div>
 </div>
@@ -207,7 +207,7 @@ permalink: /playing/
 <a class="pp-season" href="../seasons/body.html"><span class="pp-ic">🦴</span><span><b class="pp-he">גוף האדם</b><i>The human body · science</i><span class="pp-s">Movement, muscles, bones and joints, with a 3D skeleton you can turn.</span></span></a>
 <a class="pp-season" href="../seasons/maths.html"><span class="pp-ic">🔢</span><span><b class="pp-he">מספרים בתחום הרבבה</b><i>Numbers up to 10,000 · maths</i><span class="pp-s">Place value, comparing, the number line, mental and column sums.</span></span></a>
 <a class="pp-season" href="../seasons/english-homework.html"><span class="pp-ic">🥕</span><span><b class="pp-he">אנגלית: ירקות, פירות, ch ו-sh</b><i>English homework</i><span class="pp-s">One week's homework: fruit and vegetable words, and the ch and sh sounds.</span></span></a>
-<a class="pp-season" href="../seasons/english-read.html"><span class="pp-ic">📖</span><span><b class="pp-he">קריאה ומילים באנגלית</b><i>English reading &amp; vocabulary</i><span class="pp-s">Short passages read aloud, and words that come back until they stick. Grows every day.</span></span></a>
+<a class="pp-season" href="../seasons/english-read.html"><span class="pp-ic">📖</span><span><b class="pp-he">קריאה ומילים באנגלית</b><i>English reading &amp; vocabulary</i><span class="pp-s">Short passages read aloud, and words that come back until they stick. A daily refresh is planned.</span></span></a>
 </div>
 </div>
 
@@ -215,8 +215,8 @@ permalink: /playing/
 <div class="pp-final">
 <span class="pp-tag"><b>00'</b> Kick-off</span>
 <p class="pp-title">A few minutes. One match. <em>Let's play.</em></p>
-<p class="pp-sub">Open it on the phone, pick a season and kick off. No sign-up needed to start.</p>
-<div class="pp-ctas"><a class="pp-btn" href="https://body-league.netlify.app" target="_blank" rel="noopener">▶ Play now — free</a><a class="pp-ghost" href="../parents.html">For parents →</a></div>
+<p class="pp-sub">Open it on the phone, pick a season and kick off.</p>
+<div class="pp-ctas"><span class="pp-btn" style="cursor:default">Private family beta · opening to families later</span><a class="pp-ghost" href="../parents.html">For parents →</a></div>
 </div>
 </div>
 

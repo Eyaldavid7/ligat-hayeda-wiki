@@ -45,7 +45,7 @@ Honesty rules for one child: every rate is shown with its count ("7/12"), and un
 
 ## The daily English report
 
-For the English reading season, an AI agent runs once a day and writes a short report for the parent:
+**Planned, not running yet.** For the English reading season, an AI agent will run once a day and write a short report for the parent:
 
 - what the child played yesterday and how it went, per track;
 - the current reading and vocabulary levels;
