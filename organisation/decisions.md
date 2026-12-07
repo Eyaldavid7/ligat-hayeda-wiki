@@ -19,7 +19,8 @@ nav_order: 1
 | What to build, and priority | The founder, advised by the product manager |
 | Ticket content and acceptance criteria | Product manager and team leader together; the team leader can block "ready for development" |
 | How to split work, which agent does what | Team leader |
-| Code approved for QA | Team leader |
+| Technical review verdict (shared code, server, saves, events) | Tech lead; he can block on technical, security or privacy grounds |
+| Code approved for QA | Team leader, after the tech lead's approval where it is needed |
 | QA pass | The QA agent (independent) |
 | Release go | The founder-facing assistant, after the team leader's gate; the founder can always say stop |
 | Legal and privacy acceptance | A lawyer and the founder; the team leader can block on privacy grounds |

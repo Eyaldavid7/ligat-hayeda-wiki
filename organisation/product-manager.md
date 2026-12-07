@@ -1,7 +1,7 @@
 ---
 title: "Product manager: Gal Avrahami"
 parent: Organisation
-nav_order: 3
+nav_order: 4
 ---
 
 # Product manager: Gal Avrahami

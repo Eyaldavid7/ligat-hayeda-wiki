@@ -1,7 +1,7 @@
 ---
 title: AI agents
 parent: Organisation
-nav_order: 4
+nav_order: 5
 ---
 
 # AI agents

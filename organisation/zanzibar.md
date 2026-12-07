@@ -1,7 +1,7 @@
 ---
 title: The Zanzibar team
 parent: Organisation
-nav_order: 6
+nav_order: 7
 ---
 
 # The Zanzibar team

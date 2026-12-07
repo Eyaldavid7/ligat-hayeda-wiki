@@ -1,7 +1,7 @@
 ---
 title: Advisory boards
 parent: Organisation
-nav_order: 5
+nav_order: 6
 ---
 
 # Advisory boards

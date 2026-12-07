@@ -19,7 +19,8 @@ flowchart TD
   F[Founder<br/>parent, final say, can always say stop]
   A[Founder-facing assistant<br/>talks to the founder, gives the release go]
   PM[Gal Avrahami<br/>Product manager: what and why]
-  TL[Michal Oren<br/>Team leader: how, review, release gate]
+  TL[Michal Oren<br/>Team leader: process, review, release gate]
+  TECH[Eitan Shapira<br/>Tech lead: technical design and review, data contracts]
   BLD[AI builder agents<br/>one ticket each]
   QA[QA agent<br/>independent, never tests its own code]
   ZB[Zanzibar team<br/>strategy board]
@@ -34,6 +35,8 @@ flowchart TD
   PM <--> TL
   TL --> BLD
   TL --> QA
+  TL <--> TECH
+  TECH -. reviews .-> BLD
   ZB -. advises .-> F
   AB1 -. advises .-> F
   AB2 -. advises .-> F
@@ -49,6 +52,7 @@ flowchart TD
 | **The founder** | A parent who had the idea and approves everything | [Roles and decisions](decisions.md) |
 | **Michal Oren** | Team leader | [Team leader](team-leader.md) |
 | **Gal Avrahami** | Product manager | [Product manager](product-manager.md) |
+| **Eitan Shapira** | Tech lead | [Tech lead](tech-lead.md) |
 | AI builders, QA agent, content agents | Build, test and refresh content | [AI agents](ai-agents.md) |
 | **The Zanzibar team** | Seven-person strategy board | [The Zanzibar team](zanzibar.md) |
 | **First and second advisory boards** | Learning experts and game experts | [Advisory boards](advisory-boards.md) |
