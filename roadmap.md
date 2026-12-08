@@ -38,7 +38,7 @@ Seven features are live in the game. A ticket review and an external review foun
 | Plan | What it is | Status |
 |---|---|---|
 | **Daily English refresh** | A scheduled AI agent writes a daily report and adds new passages and words, which the parent approves before the child sees them | Built, not running yet (waiting on a network setting) |
-| **Photos to a new season, on the phone** | The parent photographs book pages, worksheets or past exams in the app; the AI builds a season; the parent approves it step by step | Design in progress; building will start with the founder's family only |
+| **Photos to a new season, on the phone** | The parent photographs book pages, worksheets or past exams in the app; the AI builds a season; the parent approves it step by step | Design done and reviewed; waiting for the founder's approval. Building starts with the founder's family only |
 | **Multi-family accounts** | Sign-up for parents, up to a few child profiles per family (nicknames only), per-child saves, a family dashboard | Plan only; legal review first |
 | **WhatsApp photo-in, chapter-out** | A parent sends a photo of a school page; a draft chapter and a preview link come back for approval | Plan only; legal review first |
 | **Teacher mode** | A teacher creates a class; students join with parent approval; anonymised class progress; class-wide test dates | Plan only; legal review first |
